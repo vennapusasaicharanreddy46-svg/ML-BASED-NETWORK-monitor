@@ -1,0 +1,6 @@
+{
+    "python.defaultInterpreterPath": "C:/Users/Sai Charan/python.46/.venv/Scripts/python.exe",
+    "code-runner.executorMap": {
+        "python": "\"C:/Users/Sai Charan/python.46/.venv/Scripts/python.exe\" -u"
+    }
+}
